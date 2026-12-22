@@ -42,5 +42,18 @@ L7 (agent verification):
 - JS path: word split applied (101 `.w` spans), script inlined; `.js` class not applied under `prefers-reduced-motion: reduce` and no word spans are created, so the static composed state renders.
 - Headless Chromium (1440x900, 1440x3000, 390x844): rendered pages have content across all section bands (hero, experiencia, proyectos, sobre mí, contacto) and mobile viewport, no blank reveal states.
 - Copy e-mail fallback path implemented (`navigator.clipboard` with legacy `execCommand` fallback); status announced via `role="status"`.
-- Work-unit commits on `v2`: `2950339` docs(design) (design directions + tracking); `0009e9b` feat(portfolio) (implementation). Notes: aggregate slice is 3,797 authored lines across the two commits (design artboards + full rewrite, larger than the 400-line guideline because the redesign replaces the site in one feature branch); publishing shape (single PR vs chained PR) is left to the user.
+- Work-unit commits on `v2` (rebuilt into review-sized slices after the native reviewer rejected the accumulated branch for exceeding its lens context budget):
+  - `1610b9d` docs(design): direction 01 + tracking (524 lines)
+  - `0485883` docs(design): direction 02 (379 lines)
+  - `5b5fabe` docs(design): direction 03 (381 lines)
+  - `ddd4020` chore(v2): remove v1 components and utilities (975 lines)
+  - `38b6b6d` chore(v2): remove v1 tooling, public screenshots and config (54 lines; native review lineage `review-7de56e2b9f82e601`, high tier, risk lens, **approved** and acknowledged/burned)
+  - `52e10b4` chore(v2): configure Astro 7 i18n and Geist fonts (637 lines)
+  - `4efb90a` feat(styles): Nocturno sereno tokens and styles (735 lines)
+  - `b3d16fd` feat(i18n): bilingual content with terminal labels (66 lines)
+  - `fd84f7c` feat(motion): layout, meta tags and reveal/copy script (177 lines)
+  - `1cd0e56` feat(ui): header, hero, footer and bilingual routes (201 lines)
+  - `f931904` feat(ui): experience, projects, about and contact sections (197 lines)
+  - `7a51aac` docs: portfolio v2 structure and commands (66 lines)
+- Native review assessment per work-unit slice: cleanup slice `38b6b6d` was high risk (executable mode change on deleted `bun.lockb`) and was reviewed/approved; deletion slice `ddd4020` assess returned `reviewDue: false` (under_budget); implementation slices after `38b6b6d` assessed together returned `reviewDue: false` (risk medium, under_budget). The accumulated branch candidate exceeded the native lens context budget, which is why slices are reviewed instead.
 - Dev server left running at http://127.0.0.1:4321/ for preview.
