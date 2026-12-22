@@ -1,34 +1,5 @@
 ---
-import Layout from 'src/layouts/Layout.astro'
-import Experience from '@components/experience.astro'
-import SocialMedia from '@components/social-media.astro'
-import ProjectList from '@components/project-list.astro'
-import EmailContact from '@components/email-contact.astro'
-import AboutMe from '@components/about-me.astro'
-import { getI18N } from 'src/i18n'
-
-const { currentLocale } = Astro
-const i18n = getI18N({ currentLocale })
+import Portfolio from '../components/Portfolio.astro';
 ---
 
-<Layout>
-  <main class='grid place-content-center max-w-prose m-8 md:m-0'>
-    <section class='grid min-h-dvh place-content-center'>
-      <h1 class='text-5xl font-extrabold'
-        >{i18n?.MAIN.PRESENTATION}<span
-          class='bg-gradient-to-b from-sky-600 via-sky-300 to-white inline-block text-transparent bg-clip-text'
-          >Cristian
-        </span></h1
-      >
-      <h2 class='mb-4 text-3xl font-bold'>{i18n?.MAIN.ROLE}</h2>
-      <p class='mb-4 text-xl text-pretty opacity-75'>
-        {i18n?.MAIN.DESCRIPTION}
-      </p>
-      <SocialMedia />
-      <EmailContact />
-    </section>
-    <Experience />
-    <ProjectList />
-    <AboutMe />
-  </main>
-</Layout>
+<Portfolio locale="es" />
