@@ -1,0 +1,28 @@
+{
+  "title": "Portfolio v2 — visual redesign",
+  "brief": "Visual update for Cristian Quintero's portfolio (static Astro, bilingual es/en): sober editorial style inspired by mafiatuitera.com with text animations and subtle Linux/terminal details. Content stays verbatim from the existing site.",
+  "feature": "odd/tasks/portfolio-v2.md",
+  "artboards": [
+    {
+      "file": "01-papel-editorial.html",
+      "title": "Papel editorial",
+      "tradeoff": "Closest homage to the reference: white paper, hairline rules, masked line reveal and staggered scroll reveals; nearly pure typography with a monogram figure instead of project screenshots.",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "02-nocturno-sereno.html",
+      "title": "Nocturno sereno",
+      "tradeoff": "Dark, quiet monochrome with sticky section labels and JS word-by-word stagger reveals; stronger mood, slightly more JS (degrades to static text without it).",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "03-indice-tipografico.html",
+      "title": "Índice tipográfico",
+      "tradeoff": "Swiss ledger layout: data table hero, technology ticker, inverted hover rows and animated highlight underlines; most kinetic and information-dense, least minimal of the three.",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}

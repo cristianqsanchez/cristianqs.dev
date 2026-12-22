@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "chosen": "02-nocturno-sereno.html",
+  "handoffs": {
+    "02-nocturno-sereno.html": {
+      "status": "implemented",
+      "queued": false,
+      "sentAt": "2026-12-22T06:05:14.887Z",
+      "startedAt": "2026-12-22T06:05:21.418Z",
+      "implementedAt": "2026-12-22T06:09:22.027Z",
+      "note": "Implemented Nocturno sereno in Astro on branch v2: es/en routes, Geist Variable fonts, masked hero, word-stagger reveals, terminal prompt details, copy-email, OG meta; build and headless render checks pass",
+      "previewUrl": "http://127.0.0.1:4321/"
+    }
+  }
+}
