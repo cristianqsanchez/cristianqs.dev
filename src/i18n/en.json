@@ -8,11 +8,23 @@
     "ARIA_COPY_EMAIL": "Copy email to clipboard",
     "ARIA_SEND_EMAIL": "Send an email",
     "SITE_URL": "https://cristianqs-dev.vercel.app/en/",
-    "OG_IMAGE_URL": "og-image-en.webp"
+    "OG_IMAGE_URL": "og-image-en.webp",
+    "SKIP_LINK": "Skip to content",
+    "ARIA_NAV": "Main navigation",
+    "ARIA_LANG_SWITCH": "Switch to Spanish",
+    "LABEL_ROLE": "Role",
+    "LABEL_LOCATION": "Location",
+    "LABEL_EMAIL": "Email",
+    "LABEL_LINKS": "Links",
+    "LABEL_INFO": "Contact details",
+    "LOCATION": "Medellín, Colombia 🇨🇴",
+    "COPIED": "Copied ✓",
+    "COPY_FAILED": "Couldn't copy"
   },
   "EXPERIENCE": {
     "SECTION_ID": "experience",
     "SECTION_TITLE": "Experience",
+    "COMMAND": "cd ~/experience",
     "PRAGMA": {
       "TITLE": "Junior Frontend Developer - Pragma Medellin",
       "DESCRIPTION": "Responsible for migration and development of new features of a web portal with traffic of 34k monthly users, ensuring 85% unit test coverage in each of the micro frontends of the website.",
@@ -32,6 +44,7 @@
   "PROJECTS": {
     "SECTION_ID": "projects",
     "SECTION_TITLE": "Projects",
+    "COMMAND": "ls ~/projects",
     "PROJECT_MESSAGE": "Visit project",
     "PROJECT_ALT": "Project screenshot",
     "REACT_SHOPPING_CART": {
@@ -53,11 +66,19 @@
   "ABOUT_ME": {
     "SECTION_ID": "about-me",
     "SECTION_TITLE": "About Me",
+    "COMMAND": "cat ~/about-me.md",
     "ABOUT_1": "I took my first steps in programming in 2019 while still in school. In 2021, after graduating, ",
     "ABOUT_1_HIGHLIGHT": "I focused my steps towards web development.",
     "ABOUT_2": "In 2023, I got my first job as a developer in a high-level company in Colombia, where I contributed to several projects, learned from amazing people, ",
     "ABOUT_2_HIGHLIGHT": "and had the opportunity to work with an international client.",
     "ABOUT_3": "My goal is to continue growing in the world of web development, facing new challenges that allow me to unleash my creativity and share knowledge with others, ",
     "ABOUT_3_HIGHLIGHT": "developing and disseminating in the Hispanic community."
+  },
+  "CONTACT": {
+    "SECTION_ID": "contact",
+    "SECTION_LABEL": "04 · ~/contact",
+    "TITLE": "Let's talk",
+    "SEND_BUTTON": "Send email",
+    "COPY_BUTTON": "Copy email"
   }
 }
