@@ -1,0 +1,31 @@
+---
+import { getI18N, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = getI18N(locale);
+const main = i18n.MAIN;
+const otherLocale: Locale = locale === 'es' ? 'en' : 'es';
+const switchHref = otherLocale === 'en' ? '/en/' : '/';
+---
+
+<header class="topbar" id="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">Cristian Quintero</a>
+    <nav aria-label={main.ARIA_NAV}>
+      <a class="lnk" href={`#${i18n.EXPERIENCE.SECTION_ID}`}>{i18n.EXPERIENCE.SECTION_TITLE}</a>
+      <a class="lnk" href={`#${i18n.PROJECTS.SECTION_ID}`}>{i18n.PROJECTS.SECTION_TITLE}</a>
+      <a class="lnk" href={`#${i18n.ABOUT_ME.SECTION_ID}`}>{i18n.ABOUT_ME.SECTION_TITLE}</a>
+      <a
+        class="lang"
+        href={switchHref}
+        lang={otherLocale}
+        hreflang={otherLocale}
+        aria-label={main.ARIA_LANG_SWITCH}>{otherLocale.toUpperCase()}</a
+      >
+    </nav>
+  </div>
+</header>

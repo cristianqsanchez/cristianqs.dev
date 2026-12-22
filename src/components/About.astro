@@ -1,0 +1,25 @@
+---
+import { getI18N, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = getI18N(locale);
+const about = i18n.ABOUT_ME;
+---
+
+<section class="s" id={about.SECTION_ID}>
+  <div class="wrap sgrid">
+    <p class="slabel"><b>03</b><span class="cmd">{about.COMMAND}</span></p>
+    <div class="scontent">
+      <h2 class="split" data-split>{about.SECTION_TITLE}</h2>
+      <div class="about">
+        <p class="split" data-split>{about.ABOUT_1}<strong>{about.ABOUT_1_HIGHLIGHT}</strong></p>
+        <p class="split" data-split>{about.ABOUT_2}<strong>{about.ABOUT_2_HIGHLIGHT}</strong></p>
+        <p class="split" data-split>{about.ABOUT_3}<strong>{about.ABOUT_3_HIGHLIGHT}</strong></p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+---
+import { getI18N, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const main = getI18N(locale).MAIN;
+const imageUrl = `${main.SITE_URL}${main.OG_IMAGE_URL}`;
+---
+
+<!-- Open Graph -->
+<meta property="og:url" content={main.SITE_URL} />
+<meta property="og:type" content="website" />
+<meta property="og:title" content={main.WEB_TITLE} />
+<meta property="og:description" content={main.WEB_DESCRIPTION} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:locale" content={locale === 'es' ? 'es_CO' : 'en_US'} />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:domain" content={main.SITE_URL} />
+<meta property="twitter:url" content={main.SITE_URL} />
+<meta name="twitter:title" content={main.WEB_TITLE} />
+<meta name="twitter:description" content={main.WEB_DESCRIPTION} />
+<meta name="twitter:image" content={imageUrl} />
