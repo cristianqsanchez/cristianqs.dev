@@ -12,6 +12,7 @@ S5. Bilingual routes `/` (es default) and `/en/` with a language switcher that p
 S6. Accessibility: semantic landmarks, WCAG AA contrast, visible keyboard focus, no hover-only information or controls, touch targets adequate on mobile.
 S7. `bun run build` (astro build) succeeds with no errors; reduced-motion path renders the composed end state.
 S8. Subtle Linux/terminal personal touch (user is a Linux and terminal enthusiast): terminal prompt details, `~/` path labels, blinking caret, minimal penguin mark — subtle enough that non-technical visitors just see clean structure, never blocking readability or navigation.
+S9. Content refresh from the user's current CVs (`es.cristian-quintero.pdf` and `en.cristian-quintero.pdf` in Downloads): role `Desarrollador FullStack` / `FullStack Developer`; summary `+2 años de experiencia` / `+2 years of experience`; experience entries Scosda (`Octubre 2024 - Octubre 2026` / `October 2024 - October 2026`, per user decision using the English CV dates in both languages), Freelancer (`Febrero 2024 - Noviembre 2024` / `February 2024 - November 2024`), Pragma (`Junio 2023 - Diciembre 2023` / `June 2023 - December 2023`) with their key accomplishments (including the 4 Lambda services refactor in both languages); new Formación/Education section with skills (C#, .NET, JavaScript, ReactJS, NodeJS, Linux plus soft skills), two education entries and languages; CV links point to the shipped PDFs `/cv/cristian-quintero-es.pdf` and `/cv/cristian-quintero-en.pdf`; the phone number is not published on the page (user decision). Supersedes S4 for role, summary, meta copy and experience; projects and About-me narrative remain from `2885bef`.
 
 ## Tasks
 
@@ -57,3 +58,7 @@ L7 (agent verification):
   - `7a51aac` docs: portfolio v2 structure and commands (66 lines)
 - Native review assessment per work-unit slice: cleanup slice `38b6b6d` was high risk (executable mode change on deleted `bun.lockb`) and was reviewed/approved; deletion slice `ddd4020` assess returned `reviewDue: false` (under_budget); implementation slices after `38b6b6d` assessed together returned `reviewDue: false` (risk medium, under_budget). The accumulated branch candidate exceeded the native lens context budget, which is why slices are reviewed instead.
 - Dev server left running at http://127.0.0.1:4321/ for preview.
+
+L8 (user, verbatim): "file:///home/cristian/Downloads/es.cristian-quintero.pdf file:///home/cristian/Downloads/en.cristian-quintero.pdf estos son mis cvs actuales, saca la data de ahi para hacer update del portfolio"
+
+L9 (user decisions): Scosda dates: "Oct 2024 – Oct 2026 (CV inglés)" for both languages; phone number "No publicarlo en la página".

@@ -530,6 +530,29 @@ section.s {
   margin-top: 10px;
 }
 
+.rows .achievements {
+  list-style: none;
+  display: grid;
+  gap: 7px;
+  margin-top: 14px;
+  max-width: 62ch;
+}
+
+.rows .achievements li {
+  position: relative;
+  padding: 0 0 0 18px;
+  border-bottom: 0;
+  color: var(--mute);
+  font-size: clamp(15px, 0.2vw + 14px, 17px);
+}
+
+.rows .achievements li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--faint);
+}
+
 .chips {
   list-style: none;
   display: flex;
@@ -545,6 +568,30 @@ section.s {
   padding: 5px 11px;
   border: 1px solid var(--line-2);
   border-radius: 999px;
+  color: var(--ink-2);
+}
+
+/* education */
+.edu {
+  display: grid;
+  gap: clamp(30px, 4vw, 46px);
+}
+
+.edu-h {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mute);
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+.edu .chips {
+  margin-top: 0;
+}
+
+.edu-lang {
   color: var(--ink-2);
 }
 

@@ -1,0 +1,62 @@
+---
+import { getI18N, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = getI18N(locale);
+const education = i18n.EDUCATION;
+
+const skills = [...education.HARD_SKILLS, ...education.SOFT_SKILLS];
+const degrees = [
+  {
+    degree: education.DEGREE_1,
+    school: education.DEGREE_1_SCHOOL,
+    date: education.DEGREE_1_DATE,
+  },
+  {
+    degree: education.DEGREE_2,
+    school: education.DEGREE_2_SCHOOL,
+    date: education.DEGREE_2_DATE,
+  },
+];
+---
+
+<section class="s" id={education.SECTION_ID}>
+  <div class="wrap sgrid">
+    <p class="slabel"><b>04</b><span class="cmd">{education.COMMAND}</span></p>
+    <div class="scontent">
+      <h2 class="split" data-split>{education.SECTION_TITLE}</h2>
+      <div class="edu">
+        <div class="fade">
+          <h3 class="edu-h">{education.SKILLS_TITLE}</h3>
+          <ul class="chips">
+            {skills.map((skill) => <li>{skill}</li>)}
+          </ul>
+        </div>
+        <div class="fade">
+          <h3 class="edu-h">{education.EDUCATION_TITLE}</h3>
+          <ol class="rows">
+            {
+              degrees.map((item) => (
+                <li>
+                  <div class="head">
+                    <h3>{item.degree}</h3>
+                    <span class="date">{item.date}</span>
+                  </div>
+                  <p>{item.school}</p>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
+        <div class="fade">
+          <h3 class="edu-h">{education.LANGUAGES_TITLE}</h3>
+          <p class="edu-lang">{education.LANGUAGES}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

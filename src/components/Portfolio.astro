@@ -5,6 +5,7 @@ import Hero from './Hero.astro';
 import Experience from './Experience.astro';
 import Projects from './Projects.astro';
 import About from './About.astro';
+import Education from './Education.astro';
 import Contact from './Contact.astro';
 import Footer from './Footer.astro';
 import { getI18N, type Locale } from '../i18n';
@@ -25,6 +26,7 @@ const i18n = getI18N(locale);
     <Experience locale={locale} />
     <Projects locale={locale} />
     <About locale={locale} />
+    <Education locale={locale} />
     <Contact locale={locale} />
   </main>
   <Footer />

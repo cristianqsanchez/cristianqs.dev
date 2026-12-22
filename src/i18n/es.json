@@ -1,14 +1,16 @@
 {
   "MAIN": {
     "PRESENTATION": "Hola, soy ",
-    "ROLE": "Desarrollador Frontend",
-    "DESCRIPTION": "+1 año de experiencia desarrollando aplicaciones y sitios web increíbles, centrado en la experiencia del usuario y dejando huella en los equipos. Desde Medellín, Colombia 🇨🇴.",
-    "WEB_TITLE": "Cristian Quintero - Portafolio como Desarrollador Web",
-    "WEB_DESCRIPTION": "Explora el portafolio de Cristian Quintero, descubre sus habilidades en el desarrollo web, la creación de aplicaciones y sitios web interactivos con un enfoque en el usuario y un compromiso con la calidad",
+    "ROLE": "Desarrollador FullStack",
+    "DESCRIPTION": "+2 años de experiencia como desarrollador. Enfoque en el desarrollo de aplicaciones centrado en la experiencia del usuario final y la comprensión de las necesidades del cliente. Comprometido a dejar una huella positiva y generar impacto en los equipos. Habilidades como autodidacta y capacidad de adaptación. Desde Medellín, Colombia 🇨🇴.",
+    "WEB_TITLE": "Cristian Quintero - Portafolio como Desarrollador FullStack",
+    "WEB_DESCRIPTION": "Explora el portafolio de Cristian Quintero, desarrollador FullStack con experiencia en C#, .NET, JavaScript, ReactJS y NodeJS, creando aplicaciones y sitios web con enfoque en el usuario y compromiso con la calidad.",
     "ARIA_COPY_EMAIL": "Copiar e-mail al portapapeles",
     "ARIA_SEND_EMAIL": "Enviar un e-mail",
     "SITE_URL": "https://cristianqs-dev.vercel.app/",
     "OG_IMAGE_URL": "og-image-es.webp",
+    "CV_URL": "/cv/cristian-quintero-es.pdf",
+    "LABEL_CV": "Curriculum",
     "SKIP_LINK": "Saltar al contenido",
     "ARIA_NAV": "Navegación principal",
     "ARIA_LANG_SWITCH": "Cambiar a inglés",
@@ -25,20 +27,35 @@
     "SECTION_ID": "experiencia",
     "SECTION_TITLE": "Experiencia",
     "COMMAND": "cd ~/experiencia",
+    "SCOSDA": {
+      "TITLE": "Desarrollador Fullstack - Scosda",
+      "DESCRIPTION": "Responsable del desarrollo de aplicaciones multiplataforma, encargado de definiciones, desarrollo y monitoreo de cada plataforma.",
+      "DATE": "Octubre 2024 - Octubre 2026",
+      "ACHIEVEMENTS": [
+        "Establecer definiciones de arquitectura para la integración con sistemas externos para estadísticas y contabilidad",
+        "Introducción y estandarización de tecnologías de inteligencia artificial, desde pruebas de concepto hasta implementaciones reutilizables",
+        "Monitoreo de sistema, mejora constante de la estabilidad y eficiencia de las plataformas"
+      ]
+    },
+    "FREELANCER": {
+      "TITLE": "Freelancer",
+      "DESCRIPTION": "Diseño y desarrollo de sitios web desde su fase de requerimientos hasta pasar por despliegue manteniendo constante comunicación con los clientes",
+      "DATE": "Febrero 2024 - Noviembre 2024",
+      "ACHIEVEMENTS": [
+        "Asegurar un promedio mayor al 90% en métricas de web performance en los sitios web",
+        "Realizar asesorías de SEO y mejorar el posicionamiento de los sitios web"
+      ]
+    },
     "PRAGMA": {
-      "TITLE": "Desarrollador Frontend Junior - Pragma Medellín",
-      "DESCRIPTION": "Responsable de la migración y desarrollo de nuevas características de un portal web con tráfico de 34k usuarios mensuales, asegurando un coverage de tests unitarios del 85% en cada uno de los microfrontends del sitio web",
-      "DATE": "Diciembre 2023"
-    },
-    "SELFTAUGHT_DEVELOPER": {
-      "TITLE": "Desarrollador Autodidacta",
-      "DESCRIPTION": "Desarrollo aplicaciones y productos web abordadas como retos personales o como participaciones con comunidades usando las tecnologías Javascript, React, Tailwind y frameworks como Astro",
-      "DATE": "Junio 2023"
-    },
-    "NATIONAL_PROGRAMMING_CONTEST": {
-      "TITLE": "Concurso Nacional de Programación - Fedesoft",
-      "DESCRIPTION": "Junto a mi colegio participé en un proyecto de realidad aumentada, donde contribuí en la investigación y me familiaricé con la metodología scrum",
-      "DATE": "Noviembre 2019"
+      "TITLE": "Desarrollador Frontend Junior - Pragma",
+      "DESCRIPTION": "Desarrollo de aplicaciones web, acoplándome al sistema de diseño y en constante comunicación con el dueño del producto",
+      "DATE": "Junio 2023 - Diciembre 2023",
+      "ACHIEVEMENTS": [
+        "Asegurar un coverage de test unitarios del 85% en cada uno de los microfrontends de la aplicación web",
+        "Refactorización de arquitectura de 4 servicios Lambda desplegados en la nube",
+        "Encargado de la migración e implementación de características de la aplicación y su paso por ambientes hasta su salida a producción",
+        "Optimización en el rendimiento de la aplicación, métricas de web performance y SEO"
+      ]
     }
   },
   "PROJECTS": {
@@ -74,9 +91,26 @@
     "ABOUT_3": "Mi objetivo es continuar creciendo en el mundo del desarrollo web, enfrentar nuevos retos que me permitan desplegar mi creatividad y compartir conocimiento con los demás, ",
     "ABOUT_3_HIGHLIGHT": "desarrollando y divulgando en la comunidad hispana."
   },
+  "EDUCATION": {
+    "SECTION_ID": "formacion",
+    "SECTION_TITLE": "Formación",
+    "COMMAND": "cat ~/formacion.md",
+    "SKILLS_TITLE": "Habilidades",
+    "HARD_SKILLS": ["C#", ".NET", "JavaScript", "ReactJS", "NodeJS", "Linux"],
+    "SOFT_SKILLS": ["Autodidacta", "Empatía", "Pasión por enseñar"],
+    "EDUCATION_TITLE": "Educación",
+    "DEGREE_1": "Tecnología en Sistemas",
+    "DEGREE_1_SCHOOL": "Tecnológico de Antioquia - Medellín",
+    "DEGREE_1_DATE": "2021 - 2023",
+    "DEGREE_2": "Bachiller técnico en programación",
+    "DEGREE_2_SCHOOL": "I.E Gabriela Gomez Carvajal - Medellín",
+    "DEGREE_2_DATE": "2020",
+    "LANGUAGES_TITLE": "Idiomas",
+    "LANGUAGES": "Español e Inglés"
+  },
   "CONTACT": {
     "SECTION_ID": "contacto",
-    "SECTION_LABEL": "04 · ~/contacto",
+    "SECTION_LABEL": "05 · ~/contacto",
     "TITLE": "Hablemos",
     "SEND_BUTTON": "Enviar e-mail",
     "COPY_BUTTON": "Copiar e-mail"

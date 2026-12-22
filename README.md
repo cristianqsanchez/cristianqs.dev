@@ -17,11 +17,12 @@ Personal portfolio of Cristian Quintero, Frontend Developer. Built with Astro 7 
 ├── odd/
 │   └── tasks/portfolio-v2.md  # Feature specs, tasks and log
 ├── public/
+│   ├── cv/                    # cristian-quintero-es.pdf, cristian-quintero-en.pdf
 │   ├── favicon.svg
 │   ├── og-image-es.webp
 │   ├── en/og-image-en.webp
 ├── src/
-│   ├── components/            # Header, Hero, Experience, Projects, About, Contact, Footer
+│   ├── components/            # Header, Hero, Experience, Projects, About, Education, Contact, Footer
 │   ├── i18n/                  # es.json, en.json and getI18N helper
 │   ├── layouts/Layout.astro   # Document head, fonts, global CSS, motion script
 │   ├── pages/index.astro      # Spanish (/)
@@ -33,7 +34,7 @@ Personal portfolio of Cristian Quintero, Frontend Developer. Built with Astro 7 
 
 ## Editing content
 
-All visible copy lives in `src/i18n/es.json` and `src/i18n/en.json`. Keep both files with the same keys. Existing copy is intentionally verbatim; update experience years, dates and project descriptions there.
+All visible copy lives in `src/i18n/es.json` and `src/i18n/en.json`. Keep both files with the same keys. Content is sourced from the current CVs (`public/cv/*.pdf`); update role, summary, experience, education and project descriptions there. The CV links in the hero point to the per-language PDFs in `public/cv/`.
 
 ## Motion and accessibility
 
