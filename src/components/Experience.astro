@@ -11,22 +11,22 @@ const experience = i18n.EXPERIENCE;
 
 const items = [
   {
+    title: experience.SCOSDA.TITLE,
+    description: experience.SCOSDA.DESCRIPTION,
+    date: experience.SCOSDA.DATE,
+    achievements: experience.SCOSDA.ACHIEVEMENTS,
+  },
+  {
+    title: experience.FREELANCER.TITLE,
+    description: experience.FREELANCER.DESCRIPTION,
+    date: experience.FREELANCER.DATE,
+    achievements: experience.FREELANCER.ACHIEVEMENTS,
+  },
+  {
     title: experience.PRAGMA.TITLE,
     description: experience.PRAGMA.DESCRIPTION,
     date: experience.PRAGMA.DATE,
-    stack: ['NextJS', 'TypeScript'],
-  },
-  {
-    title: experience.SELFTAUGHT_DEVELOPER.TITLE,
-    description: experience.SELFTAUGHT_DEVELOPER.DESCRIPTION,
-    date: experience.SELFTAUGHT_DEVELOPER.DATE,
-    stack: [] as string[],
-  },
-  {
-    title: experience.NATIONAL_PROGRAMMING_CONTEST.TITLE,
-    description: experience.NATIONAL_PROGRAMMING_CONTEST.DESCRIPTION,
-    date: experience.NATIONAL_PROGRAMMING_CONTEST.DATE,
-    stack: [] as string[],
+    achievements: experience.PRAGMA.ACHIEVEMENTS,
   },
 ];
 ---
@@ -45,13 +45,11 @@ const items = [
                 <span class="date">{item.date}</span>
               </div>
               <p>{item.description}</p>
-              {item.stack.length > 0 && (
-                <ul class="chips">
-                  {item.stack.map((tech) => (
-                    <li>{tech}</li>
-                  ))}
-                </ul>
-              )}
+              <ul class="achievements">
+                {item.achievements.map((achievement) => (
+                  <li>{achievement}</li>
+                ))}
+              </ul>
             </li>
           ))
         }

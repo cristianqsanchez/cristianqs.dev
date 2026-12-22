@@ -1,14 +1,16 @@
 {
   "MAIN": {
     "PRESENTATION": "Hi, I'm ",
-    "ROLE": "Frontend Developer",
-    "DESCRIPTION": "+1 year of experience developing amazing applications and websites, focused on user experience and making a mark on teams. From Medellin, Colombia 🇨🇴.",
-    "WEB_TITLE": "Cristian Quintero - Web Developer Portfolio",
-    "WEB_DESCRIPTION": "Explore Cristian Quintero's portfolio, discover his skills in web development, creating interactive applications and websites with a focus on the user and a commitment to quality.",
+    "ROLE": "FullStack Developer",
+    "DESCRIPTION": "+2 years of experience as a fullstack developer. Focused on user-centric application development and understanding client needs. Committed to making a positive impact and generating impact within teams. Skills include self-learning and adaptability. From Medellin, Colombia 🇨🇴.",
+    "WEB_TITLE": "Cristian Quintero - FullStack Developer Portfolio",
+    "WEB_DESCRIPTION": "Explore Cristian Quintero's portfolio, a FullStack developer experienced in C#, .NET, JavaScript, ReactJS and NodeJS, building applications and websites with a focus on the user and a commitment to quality.",
     "ARIA_COPY_EMAIL": "Copy email to clipboard",
     "ARIA_SEND_EMAIL": "Send an email",
     "SITE_URL": "https://cristianqs-dev.vercel.app/en/",
     "OG_IMAGE_URL": "og-image-en.webp",
+    "CV_URL": "/cv/cristian-quintero-en.pdf",
+    "LABEL_CV": "Resume",
     "SKIP_LINK": "Skip to content",
     "ARIA_NAV": "Main navigation",
     "ARIA_LANG_SWITCH": "Switch to Spanish",
@@ -25,20 +27,35 @@
     "SECTION_ID": "experience",
     "SECTION_TITLE": "Experience",
     "COMMAND": "cd ~/experience",
+    "SCOSDA": {
+      "TITLE": "Fullstack Developer - Scosda",
+      "DESCRIPTION": "Responsible for the development of cross-platform applications, in charge of architecture definitions, development, and monitoring of each platform.",
+      "DATE": "October 2024 - October 2026",
+      "ACHIEVEMENTS": [
+        "Defined architecture for integration with external systems for statistics and accounting.",
+        "Introduced and standardized AI technologies, from proof of concept to reusable implementations.",
+        "System monitoring and continuous improvement of platform stability and efficiency."
+      ]
+    },
+    "FREELANCER": {
+      "TITLE": "Freelancer",
+      "DESCRIPTION": "Designed and developed websites from requirements gathering to deployment, maintaining constant communication with clients.",
+      "DATE": "February 2024 - November 2024",
+      "ACHIEVEMENTS": [
+        "Achieved over 90% average in web performance metrics across websites.",
+        "Provided SEO consulting and improved website search rankings."
+      ]
+    },
     "PRAGMA": {
-      "TITLE": "Junior Frontend Developer - Pragma Medellin",
-      "DESCRIPTION": "Responsible for migration and development of new features of a web portal with traffic of 34k monthly users, ensuring 85% unit test coverage in each of the micro frontends of the website.",
-      "DATE": "December 2023"
-    },
-    "SELFTAUGHT_DEVELOPER": {
-      "TITLE": "Self-taught Developer",
-      "DESCRIPTION": "Development of applications and web products approached as personal challenges or as contributions to communities using technologies such as Javascript, React, Tailwind, and frameworks like Astro.",
-      "DATE": "June 2023"
-    },
-    "NATIONAL_PROGRAMMING_CONTEST": {
-      "TITLE": "National Programming Contest - Fedesoft",
-      "DESCRIPTION": "Together with my school, I participated in an augmented reality project, where I contributed to research and became familiar with the scrum methodology.",
-      "DATE": "November 2019"
+      "TITLE": "Junior Frontend Developer - Pragma",
+      "DESCRIPTION": "Developed applications and websites, adhering to design systems and maintaining constant communication with the product owner.",
+      "DATE": "June 2023 - December 2023",
+      "ACHIEVEMENTS": [
+        "Ensured 85% unit test coverage in each of the web application's microfrontends.",
+        "Refactored the architecture of 4 Lambda services deployed in the cloud.",
+        "Responsible for migrating and implementing application features across environments until production release.",
+        "Optimized application performance, web performance metrics, and SEO."
+      ]
     }
   },
   "PROJECTS": {
@@ -74,9 +91,26 @@
     "ABOUT_3": "My goal is to continue growing in the world of web development, facing new challenges that allow me to unleash my creativity and share knowledge with others, ",
     "ABOUT_3_HIGHLIGHT": "developing and disseminating in the Hispanic community."
   },
+  "EDUCATION": {
+    "SECTION_ID": "education",
+    "SECTION_TITLE": "Education",
+    "COMMAND": "cat ~/education.md",
+    "SKILLS_TITLE": "Skills",
+    "HARD_SKILLS": ["C#", ".NET", "JavaScript", "ReactJS", "NodeJS", "Linux"],
+    "SOFT_SKILLS": ["Self-taught", "Empathy", "Passion for teaching"],
+    "EDUCATION_TITLE": "Education",
+    "DEGREE_1": "Systems Technology",
+    "DEGREE_1_SCHOOL": "Tecnológico de Antioquia - Medellín",
+    "DEGREE_1_DATE": "2021 - 2023",
+    "DEGREE_2": "Technical Bachelor in Programming",
+    "DEGREE_2_SCHOOL": "I.E Gabriela Gomez Carvajal - Medellín",
+    "DEGREE_2_DATE": "2020",
+    "LANGUAGES_TITLE": "Languages",
+    "LANGUAGES": "Spanish and English"
+  },
   "CONTACT": {
     "SECTION_ID": "contact",
-    "SECTION_LABEL": "04 · ~/contact",
+    "SECTION_LABEL": "05 · ~/contact",
     "TITLE": "Let's talk",
     "SEND_BUTTON": "Send email",
     "COPY_BUTTON": "Copy email"
