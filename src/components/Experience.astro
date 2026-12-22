@@ -1,0 +1,61 @@
+---
+import { getI18N, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = getI18N(locale);
+const experience = i18n.EXPERIENCE;
+
+const items = [
+  {
+    title: experience.PRAGMA.TITLE,
+    description: experience.PRAGMA.DESCRIPTION,
+    date: experience.PRAGMA.DATE,
+    stack: ['NextJS', 'TypeScript'],
+  },
+  {
+    title: experience.SELFTAUGHT_DEVELOPER.TITLE,
+    description: experience.SELFTAUGHT_DEVELOPER.DESCRIPTION,
+    date: experience.SELFTAUGHT_DEVELOPER.DATE,
+    stack: [] as string[],
+  },
+  {
+    title: experience.NATIONAL_PROGRAMMING_CONTEST.TITLE,
+    description: experience.NATIONAL_PROGRAMMING_CONTEST.DESCRIPTION,
+    date: experience.NATIONAL_PROGRAMMING_CONTEST.DATE,
+    stack: [] as string[],
+  },
+];
+---
+
+<section class="s" id={experience.SECTION_ID}>
+  <div class="wrap sgrid">
+    <p class="slabel"><b>01</b><span class="cmd">{experience.COMMAND}</span></p>
+    <div class="scontent">
+      <h2 class="split" data-split>{experience.SECTION_TITLE}</h2>
+      <ol class="rows">
+        {
+          items.map((item) => (
+            <li class="fade">
+              <div class="head">
+                <h3>{item.title}</h3>
+                <span class="date">{item.date}</span>
+              </div>
+              <p>{item.description}</p>
+              {item.stack.length > 0 && (
+                <ul class="chips">
+                  {item.stack.map((tech) => (
+                    <li>{tech}</li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</section>

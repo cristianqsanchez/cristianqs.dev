@@ -1,0 +1,36 @@
+---
+import { getI18N, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const i18n = getI18N(locale);
+const main = i18n.MAIN;
+const contact = i18n.CONTACT;
+const EMAIL = 'cristianquintero316@gmail.com';
+---
+
+<section class="contact" id={contact.SECTION_ID}>
+  <div class="wrap">
+    <span class="mono fade">{contact.SECTION_LABEL}</span>
+    <h2 class="split" data-split>{contact.TITLE}<span class="soft">.</span></h2>
+    <a class="email fade" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+    <div class="row fade">
+      <a class="btn" href={`mailto:${EMAIL}`}>
+        {contact.SEND_BUTTON} <span class="arr" aria-hidden="true">→</span>
+      </a>
+      <button class="btn ghost" type="button" data-copy-email aria-label={main.ARIA_COPY_EMAIL}>
+        {contact.COPY_BUTTON}
+      </button>
+      <span
+        class="copied"
+        data-copy-status
+        data-copied={main.COPIED}
+        data-copy-failed={main.COPY_FAILED}
+        role="status"
+        aria-live="polite"></span>
+    </div>
+  </div>
+</section>
